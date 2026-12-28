@@ -60,7 +60,7 @@ The composite risk model was visually compared against Melbourne Water's **LSIO 
 ## Limitations
 - DEM values represent height above sea level (AHD), not height above the river channel, so the model relies on the combined elevation + river-distance approach rather than a simple elevation threshold.
 - The river network is sourced from OpenStreetMap and may not capture all minor tributaries or engineered drainage channels included in official flood modelling.
-- 9 SA1s (4.6% of the study area) were excluded due to DEM data gaps over open space.
+- 9 of 196 SA1s (4.6%), home to 3,389 residents, were excluded due to DEM data gaps.
 
 ## Tools
 QGIS 3.x · QuickOSM plugin · Zonal Statistics · Raster Proximity (Distance) · Field Calculator
