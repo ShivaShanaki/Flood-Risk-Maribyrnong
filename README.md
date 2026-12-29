@@ -49,7 +49,7 @@ Explore the results on an interactive ArcGIS Online map. Click any SA1 to see it
 Nearly half of the study area's population (with valid data) lives in areas classified as High or Very High flood risk, mainly close to the Maribyrnong River.
 
 ## Validation Against Official Flood Mapping
-The composite risk model was visually compared against Melbourne Water's **LSIO (Land Subject to Inundation Overlay)**, accessed via VicPlan. The two datasets show partial spatial agreement:
+The composite risk model was visually compared against the **LSIO (Land Subject to Inundation Overlay)** in the planning scheme, accessed via VicPlan. The two datasets show partial spatial agreement:
 
 - Both show low-lying land along the river, including parts of West Melbourne and Kensington, as flood-prone.
 - Minor discrepancies appear near smaller drainage channels not captured in the OSM-derived river network used in this model — a known limitation of relying on volunteer-mapped hydrology data.
