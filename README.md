@@ -52,14 +52,14 @@ Nearly half of the study area's population (with valid data) lives in areas clas
 The composite risk model was visually compared against the **LSIO (Land Subject to Inundation Overlay)** in the planning scheme, accessed via VicPlan. The two datasets show partial spatial agreement:
 
 - Both show low-lying land along the river, including parts of West Melbourne and Kensington, as flood-prone.
-- Minor discrepancies appear near smaller drainage channels not captured in the OSM-derived river network used in this model — a known limitation of relying on volunteer-mapped hydrology data.
+- Small differences appear near smaller drainage channels not captured in the OSM-derived river network used in this model — a known limitation of relying on volunteer-mapped hydrology data.
 - A large part of the West Melbourne port area is classed as Very High risk by this model but is mostly outside the LSIO, which suggests elevation and distance alone can overestimate risk.
 
 *(See `LSIO_comparison_vicplan.png` and `RiskScore_QGIS_comparison.png` for the side-by-side maps.)*
 
 ## Limitations
-- DEM values represent height above sea level (AHD), not height above the river channel, so the model relies on the combined elevation + river-distance approach rather than a simple elevation threshold.
-- The river network is sourced from OpenStreetMap and may not capture all minor tributaries or engineered drainage channels included in official flood modelling.
+- DEM values represent height above sea level (AHD), not height above the river channel, so the model relies on the combined elevation + river-distance approach rather than a simple height limit.
+- The river network is sourced from OpenStreetMap and may not capture all small side streams or engineered drainage channels included in official flood modelling.
 - 9 of 196 SA1s (4.6%), home to 3,389 residents, were excluded due to DEM data gaps.
 
 ## Tools
